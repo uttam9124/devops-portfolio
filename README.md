@@ -1,6 +1,9 @@
 # UTTAM_OS | DevOps Engineer Portfolio
 
 [![Portfolio CI](https://github.com/uttam9124/devops-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/uttam9124/devops-portfolio/actions/workflows/ci.yml)
+
+**Live Portfolio:** https://devops-portfolio-nu-six.vercel.app
+
 A cinematic, terminal-inspired DevOps portfolio showcasing
 cloud infrastructure, automation, CI/CD, containerization,
 and monitoring projects.
@@ -203,8 +206,40 @@ Aspiring DevOps Engineer
 - Performance optimization: Completed
 - Local Lighthouse audit: Completed
 - GitHub publishing: Completed
-- Public deployment: Pending
+- Public deployment: Completed (Vercel)
 
 ---
 
 Built with React and a DevOps mindset.
+
+## Production Verification
+
+Live URL: https://devops-portfolio-nu-six.vercel.app
+
+| Lighthouse Category | Production Score |
+|---------------------|------------------|
+| Performance | 100/100 |
+| Accessibility | 100/100 |
+| Best Practices | 100/100 |
+| SEO | 100/100 |
+
+Scores recorded during production Lighthouse audits
+in Chrome Incognito mode. Results may vary.
+
+### Validated Features
+
+- Production website: HTTP 200
+- HTTPS and HSTS enabled
+- Resume PDF availability verified
+- Profile image availability verified
+- SEO robots.txt verified
+- Live EmailJS contact form verified
+- Responsive user interface verified
+- GitHub Actions CI pipeline passed
+- Vercel production deployment successful
+
+### Deployment Workflow
+
+Local Development -> GitHub -> GitHub Actions CI
+                              -> Vercel Deployment
+
