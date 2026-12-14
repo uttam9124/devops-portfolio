@@ -1,5 +1,6 @@
 # UTTAM_OS | DevOps Engineer Portfolio
 
+[![Portfolio CI](https://github.com/uttam9124/devops-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/uttam9124/devops-portfolio/actions/workflows/ci.yml)
 A cinematic, terminal-inspired DevOps portfolio showcasing
 cloud infrastructure, automation, CI/CD, containerization,
 and monitoring projects.
@@ -201,7 +202,7 @@ Aspiring DevOps Engineer
 - Contact form integration: Completed
 - Performance optimization: Completed
 - Local Lighthouse audit: Completed
-- GitHub publishing: Pending
+- GitHub publishing: Completed
 - Public deployment: Pending
 
 ---
